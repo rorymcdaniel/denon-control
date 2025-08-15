@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    
+    <EditTextPreference
+        app:key="ip_address"
+        app:title="@string/ip_address_title"
+        app:summary="@string/ip_address_summary"
+        app:defaultValue="192.168.68.78"
+        app:useSimpleSummaryProvider="true" />
+        
+</PreferenceScreen>
